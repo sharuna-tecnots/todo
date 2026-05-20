@@ -1,0 +1,42 @@
+export const mockTodos = [
+  {
+    id: "1",
+    title: "Learn Next.js App Router",
+    description: "Understand layouts, routing, and server components.",
+    completed: false,
+    priority: "high",
+    createdAt: "2026-05-20",
+  },
+  {
+    id: "2",
+    title: "Setup shadcn/ui",
+    description: "Install and configure reusable UI components.",
+    completed: true,
+    priority: "medium",
+    createdAt: "2026-05-19",
+  },
+  {
+    id: "3",
+    title: "Practice TanStack Query",
+    description: "Learn useQuery and useMutation with mock APIs.",
+    completed: false,
+    priority: "high",
+    createdAt: "2026-05-18",
+  },
+  {
+    id: "4",
+    title: "Integrate Tiptap Editor",
+    description: "Add rich text editor for todo descriptions.",
+    completed: false,
+    priority: "low",
+    createdAt: "2026-05-17",
+  },
+  {
+    id: "5",
+    title: "Build Todo Card Component",
+    description: "Create reusable task card with priority badge.",
+    completed: true,
+    priority: "medium",
+    createdAt: "2026-05-16",
+  },
+]

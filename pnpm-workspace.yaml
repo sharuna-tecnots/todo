@@ -1,0 +1,5 @@
+allowBuilds:
+  bcrypt: true
+  msw: set this to true or false
+  sharp: true
+  unrs-resolver: true
